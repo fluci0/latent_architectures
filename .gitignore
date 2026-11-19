@@ -1,0 +1,5 @@
+*.npy
+*.npy
+__pycache__/
+*.pyc
+.spyproject/

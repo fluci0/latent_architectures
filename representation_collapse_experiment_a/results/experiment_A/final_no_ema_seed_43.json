@@ -1,0 +1,33 @@
+{
+  "mode": "no_ema",
+  "seed": 43,
+  "epochs": 100,
+  "train_loss": 1.52633094165802,
+  "val_loss": 1.1979680948448181,
+  "total_variance": 815.3571874863424,
+  "effective_rank": 1.117355217279827,
+  "eigenvalues": [
+    796.2837355641971,
+    19.07345192214534
+  ],
+  "linear_probe": {
+    "features": [
+      "sin_theta",
+      "cos_theta",
+      "omega_rad_s"
+    ],
+    "r2_per_variable": {
+      "sin_theta": 0.011062145233154297,
+      "cos_theta": 0.2257182002067566,
+      "omega_rad_s": 0.03303873538970947
+    },
+    "mse_per_variable": {
+      "sin_theta": 0.4901760518550873,
+      "cos_theta": 0.25665605068206787,
+      "omega_rad_s": 7.925116062164307
+    },
+    "r2_mean": 0.08993969112634659,
+    "train_samples": 400000,
+    "test_samples": 50000
+  }
+}
