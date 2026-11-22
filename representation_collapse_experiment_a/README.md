@@ -95,7 +95,11 @@ The experiment includes five runs per model (ten runs in total).
 ### 1. Latent predictive MSE
 
 $$
-\mathcal{L}_{\mathrm{JEPA}} = \operatorname{MSE}(P(E_\theta(x_t)),\ \operatorname{stopgrad}(E_{\mathrm{target}}(x_{t+1})))
+\mathcal{L}_{\mathrm{JEPA}} =
+\mathrm{MSE}\left(
+P(E_{\theta}(x_t)),
+\mathrm{stopgrad}(E_{\mathrm{target}}(x_{t+1}))
+\right)
 $$
 
 Training and validation MSE are tracked each epoch. **These losses are measured in each model's own latent coordinates and are not direct physical-state prediction errors.** Their absolute values are therefore not a fair standalone measure of which model predicts the physical pendulum better.
