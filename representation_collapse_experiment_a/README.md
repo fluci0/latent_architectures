@@ -62,9 +62,9 @@ The target branch does not receive backpropagated gradients in either configurat
 
 The model uses consecutive observations from pendulum trajectories:
 
-\[
+$$
 x_t = [\sin(\theta_t),\ \cos(\theta_t),\ \omega_t]
-\]
+$$
 
 The target is the next state \(x_{t+1}\). The script:
 
@@ -94,9 +94,9 @@ The experiment includes five runs per model (ten runs in total).
 
 ### 1. Latent predictive MSE
 
-\[
+$$
 \mathcal{L}_{\mathrm{JEPA}} = \operatorname{MSE}(P(E_\theta(x_t)),\ \operatorname{stopgrad}(E_{\mathrm{target}}(x_{t+1})))
-\]
+$$
 
 Training and validation MSE are tracked each epoch. **These losses are measured in each model's own latent coordinates and are not direct physical-state prediction errors.** Their absolute values are therefore not a fair standalone measure of which model predicts the physical pendulum better.
 
@@ -114,9 +114,9 @@ Effective rank alone cannot establish whether a representation has collapsed: bo
 
 After training, the context encoder is frozen. An ordinary least-squares linear regression is fitted on training representations and evaluated on the held-out test set to reconstruct the **current** physical state:
 
-\[
+$$
 \hat{x}_t = W E_\theta(x_t) + b
-\]
+$$
 
 Results indicates R² per variable and MSE for `sin_theta`, `cos_theta`, and `omega_rad_s`. This measures **linear recoverability**, not all information encoded in the representation, and **not** future-state prediction.
 
