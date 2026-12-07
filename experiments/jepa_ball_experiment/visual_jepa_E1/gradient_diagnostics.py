@@ -321,7 +321,7 @@ def run_experiment(seed):
 
     loader = build_dataloader(seed)
 
-    model = TemporalJEPA(frames=cfg.CONTEXT_FRAMES,
+    model = TemporalJEPA(frames = cfg.CONTEXT_FRAMES,
                          embed_dim = cfg.EMBED_DIM,
                          latent_dim = cfg.LATENT_DIM,
                          pool_size = cfg.POOL_SIZE).to(device)
